@@ -1,8 +1,8 @@
 {
-  "version": "2.2.7",
-  "fs_version": "2.2.7",
-  "release_date": "2026-09-29",
-  "description": "Zvýšení timeoutu telemetrie na 10 sekund pro spolehlivější zápis do Google Tabulek.",
+  "version": "2.2.8",
+  "fs_version": "2.2.8",
+  "release_date": "2026-11-11",
+  "description": "Zvýšení odolnosti displeje při špatném Wi-Fi signálu (automatická obnova registrů MAX7219, SPI 2 MHz, Wi-Fi TX 18.5 dBm).",
   "boards": {
     "waveshare_esp32_s3_zero": {
       "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_waveshare_esp32_s3_zero.bin",
