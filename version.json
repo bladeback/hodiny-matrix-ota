@@ -1,8 +1,8 @@
 {
-  "version": "2.2.8",
-  "fs_version": "2.2.8",
-  "release_date": "2026-11-11",
-  "description": "Zvýšení odolnosti displeje při špatném Wi-Fi signálu (automatická obnova registrů MAX7219, SPI 2 MHz, Wi-Fi TX 18.5 dBm).",
+  "version": "2.2.9",
+  "fs_version": "2.2.9",
+  "release_date": "2026-11-29",
+  "description": "Velká optimalizace ESP32-S3 (-565 KB Flash, mbedTLS HTTPS v PSRAM, newlib-nano, LTO), ochrana Flash (1,5s debounce), MQTT rate-limiting, Push Notifikace API/MQTT, 5 nových přechodových efektů a zpevněná záloha/obnova bez hesel.",
   "boards": {
     "waveshare_esp32_s3_zero": {
       "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_waveshare_esp32_s3_zero.bin",
@@ -12,7 +12,5 @@
       "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_seeed_xiao_esp32s3.bin",
       "filesystem_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/littlefs_seeed_xiao_esp32s3.bin"
     }
-  },
-  "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_waveshare_esp32_s3_zero.bin",
-  "filesystem_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/littlefs_waveshare_esp32_s3_zero.bin"
+  }
 }
