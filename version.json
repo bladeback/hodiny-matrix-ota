@@ -1,8 +1,8 @@
 {
-  "version": "2.2.9",
+  "version": "2.3.0",
   "fs_version": "2.2.9",
-  "release_date": "2026-11-29",
-  "description": "Velká optimalizace ESP32-S3 (-565 KB Flash, mbedTLS HTTPS v PSRAM, newlib-nano, LTO), ochrana Flash (1,5s debounce), MQTT rate-limiting, Push Notifikace API/MQTT, 5 nových přechodových efektů a zpevněná záloha/obnova bez hesel.",
+  "release_date": "2026-11-30",
+  "description": "Sametové rolování textu bez škubání: 5ms přesný časový rastr (vTaskDelayUntil), pevný krok rolování (ScrollTimer), dirty-flag pro SPI (přenos jen při změně pixelu) a přímé čtení RTC času na Core 1 proti zamrzání při HTTPS telemetrii.",
   "boards": {
     "waveshare_esp32_s3_zero": {
       "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_waveshare_esp32_s3_zero.bin",
