@@ -1,8 +1,8 @@
 {
-  "version": "2.3.2",
-  "fs_version": "2.3.0",
-  "release_date": "2026-11-30",
-  "description": "Webserver vylepšení (HttpSecurity): ETag + 304 Not Modified cache pro bleskové načítání WebUI a čerstvé soubory po OTA, CORS + OPTIONS preflight pro /api/status a /api/notify (lokální dashboardy/HA) a Sec-Fetch-Site/Origin CSRF ochrana pro factory_reset, restore a reset_wifi.",
+  "version": "2.3.3",
+  "fs_version": "2.3.1",
+  "release_date": "2026-12-01",
+  "description": "Softwarový upgrade (Balíky A-C + WebUI): WebConsole převedena na 8KB statický ring buffer bez alokací na haldě s UTF-8 sanitizací; Autojas LDR vylepšen o 5-vzorkový mediánový filtr, gamma křivku a časově nezávislé vyhlazování; MQTT získalo exponenciální backoff s jitterem, LWT availability pro Home Assistant a throttling chybových logů; WebUI nově jasně upozorní bannerem s tlačítkem Restart po změně síťových položek.",
   "boards": {
     "waveshare_esp32_s3_zero": {
       "firmware_url": "https://raw.githubusercontent.com/bladeback/hodiny-matrix-ota/main/firmware_waveshare_esp32_s3_zero.bin",
